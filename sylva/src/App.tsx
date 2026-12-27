@@ -30,7 +30,7 @@ import { StudyLogView } from './components/StudyLogView';
 import { AiHelperView } from './components/AiHelperView';
 import { PlannersView } from './components/PlannersView';
 import { CalendarView } from './components/CalendarView';
-import { TrackersView } from './components/TrackersView';
+
 import { VisionBoardView } from './components/VisionBoardView';
 import { getDefaultVisionBoards } from './data/defaultVisionBoards';
 import { NotesView } from './components/NotesView';
