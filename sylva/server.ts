@@ -21,8 +21,7 @@ function getGeminiClient(): GoogleGenAI | null {
 }
 
 function hasClaudeKey(): boolean {
-  const key = process.env.ANTHROPIC_API_KEY?.trim();
-  return Boolean(key && key.length > 10);
+  return false;
 }
 
 async function createApp() {
