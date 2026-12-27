@@ -185,17 +185,6 @@ export default function App() {
     }));
   }, []);
 
-  const handleIncrementTracker = useCallback((trackerId: string) => {
-    setState((prev) => ({
-      ...prev,
-      trackers: prev.trackers.map((t) => {
-        if (t.id !== trackerId) return t;
-        const next = t.current >= t.target ? t.current : t.current + 1;
-        return { ...t, current: next };
-      }),
-    }));
-  }, []);
-
   const handleAddNotebook = useCallback(
     (book: NotebookBook) => {
       setState((prev) => ({
