@@ -1,0 +1,532 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  --spine-bg: #2e412e;
+  --spine-bg-deep: #243424;
+  --spine-text: #f3ede0;
+  --spine-muted: #c2c9b8;
+  --spine-active-bg: #f6f1e3;
+  --spine-active-text: #2e3f2b;
+  --desk-bg: #ddd4be;
+  --canvas-bg: #eae3d1;
+  --paper-bg: #f8f4e9;
+  --paper-card: #fcfaf3;
+  --paper-border: #d9cfb8;
+  --paper-line: #dfd6c0;
+  --ink: #2d261d;
+  --ink-secondary: #5a5041;
+  --ink-muted: #7d715e;
+  --accent: #587447;
+  --accent-hover: #49623a;
+  --accent-soft: #e3eadb;
+  --gold: #c99238;
+  --wood: #8b5e35;
+  --wood-dark: #6c4625;
+  --wood-light: #b68859;
+  --spiral-main: #b78d4a;
+  --spiral-highlight: #f0d79c;
+  --spiral-shadow: #6e5122;
+}
+
+[data-theme="autumn"] {
+  --spine-bg: #462f26;
+  --spine-bg-deep: #36221b;
+  --spine-muted: #d4bfb3;
+  --spine-active-text: #442b21;
+  --desk-bg: #dfd0bc;
+  --canvas-bg: #ede1d2;
+  --paper-bg: #faf3e8;
+  --paper-card: #fdf9f2;
+  --paper-border: #dccab5;
+  --paper-line: #e4d4c2;
+  --accent: #9c5634;
+  --accent-hover: #834628;
+  --accent-soft: #f0e1d6;
+  --gold: #cb8c2c;
+}
+
+[data-theme="sage"] {
+  --spine-bg: #364b48;
+  --spine-bg-deep: #293b39;
+  --spine-muted: #bfd0cd;
+  --spine-active-text: #2c403d;
+  --desk-bg: #d4ddd8;
+  --canvas-bg: #e3eae5;
+  --paper-bg: #f5f7f3;
+  --paper-card: #fbfcf9;
+  --paper-border: #cdd6cf;
+  --paper-line: #d4dfd7;
+  --accent: #4c746e;
+  --accent-hover: #3d605b;
+  --accent-soft: #dce8e6;
+  --gold: #c49642;
+}
+
+[data-theme="lavender"] {
+  --spine-bg: #3b354b;
+  --spine-bg-deep: #2e293c;
+  --spine-muted: #ccc4dc;
+  --spine-active-text: #352e45;
+  --desk-bg: #dad5e0;
+  --canvas-bg: #e8e3ed;
+  --paper-bg: #f7f4f9;
+  --paper-card: #fcfafd;
+  --paper-border: #d5cde0;
+  --paper-line: #dcd4e6;
+  --accent: #685b8a;
+  --accent-hover: #564a75;
+  --accent-soft: #e6e1ef;
+  --gold: #c79a4b;
+}
+
+[data-theme="strawberry"] {
+  --spine-bg: #7a4754;
+  --spine-bg-deep: #623641;
+  --spine-text: #fff5f7;
+  --spine-muted: #eccad2;
+  --spine-active-bg: #fff6f8;
+  --spine-active-text: #6d3d4a;
+  --desk-bg: #ecd9de;
+  --canvas-bg: #f6e9ec;
+  --paper-bg: #fcf4f6;
+  --paper-card: #fffafb;
+  --paper-border: #e4cbd1;
+  --paper-line: #ebd4da;
+  --ink: #3c272c;
+  --ink-secondary: #684b52;
+  --ink-muted: #8f6f76;
+  --accent: #c26c82;
+  --accent-hover: #a8566b;
+  --accent-soft: #f5dde3;
+  --gold: #d6984d;
+}
+
+[data-theme="matcha"] {
+  --spine-bg: #455939;
+  --spine-bg-deep: #36472c;
+  --spine-text: #f6f8f1;
+  --spine-muted: #cad6bf;
+  --spine-active-bg: #f9faf4;
+  --spine-active-text: #394b2f;
+  --desk-bg: #dce3d1;
+  --canvas-bg: #eaefe1;
+  --paper-bg: #f7f9f2;
+  --paper-card: #fcfdf8;
+  --paper-border: #d3dbc4;
+  --paper-line: #dbe2cd;
+  --ink: #2c3525;
+  --ink-secondary: #536049;
+  --ink-muted: #76846c;
+  --accent: #6c8f4f;
+  --accent-hover: #58783e;
+  --accent-soft: #e3ecd9;
+  --gold: #c9973b;
+}
+
+[data-theme="blueberry"] {
+  --spine-bg: #364860;
+  --spine-bg-deep: #29384c;
+  --spine-text: #f2f6fb;
+  --spine-muted: #bfd0e2;
+  --spine-active-bg: #f5f9fd;
+  --spine-active-text: #2c3d52;
+  --desk-bg: #d4deea;
+  --canvas-bg: #e5ecf4;
+  --paper-bg: #f4f7fb;
+  --paper-card: #fafcfe;
+  --paper-border: #cbd6e4;
+  --paper-line: #d4dfec;
+  --ink: #223042;
+  --ink-secondary: #4a5a6e;
+  --ink-muted: #6e7f93;
+  --accent: #4e739e;
+  --accent-hover: #3f6087;
+  --accent-soft: #dde7f2;
+  --gold: #cb9943;
+}
+
+[data-theme="honey"] {
+  --spine-bg: #6b522c;
+  --spine-bg-deep: #554020;
+  --spine-text: #fdf8ec;
+  --spine-muted: #e2d1b2;
+  --spine-active-bg: #fffaf0;
+  --spine-active-text: #594322;
+  --desk-bg: #e9dec4;
+  --canvas-bg: #f5edda;
+  --paper-bg: #fbf6e9;
+  --paper-card: #fffcf4;
+  --paper-border: #e1d4b3;
+  --paper-line: #e7dbc0;
+  --ink: #382c1a;
+  --ink-secondary: #635238;
+  --ink-muted: #8a7759;
+  --accent: #c48c2d;
+  --accent-hover: #a87520;
+  --accent-soft: #f5e7c9;
+  --gold: #d4982a;
+}
+
+[data-theme="peach"] {
+  --spine-bg: #784b3e;
+  --spine-bg-deep: #613a2f;
+  --spine-text: #fdf4f0;
+  --spine-muted: #e7c8be;
+  --spine-active-bg: #fff6f2;
+  --spine-active-text: #653d31;
+  --desk-bg: #ecd9d0;
+  --canvas-bg: #f6e9e2;
+  --paper-bg: #fcf4f0;
+  --paper-card: #fffaf7;
+  --paper-border: #e5cbc0;
+  --paper-line: #ebd4ca;
+  --ink: #3b2721;
+  --ink-secondary: #684c44;
+  --ink-muted: #8f7066;
+  --accent: #cc795e;
+  --accent-hover: #b3644b;
+  --accent-soft: #f6e1d9;
+  --gold: #cf9440;
+}
+
+[data-theme="ocean"] {
+  --spine-bg: #1e4656;
+  --spine-bg-deep: #153441;
+  --spine-text: #f0f9fc;
+  --spine-muted: #b8d7e0;
+  --spine-active-bg: #f4fbfd;
+  --spine-active-text: #1c4454;
+  --desk-bg: #d7e8ee;
+  --canvas-bg: #e7f2f6;
+  --paper-bg: #f4fafc;
+  --paper-card: #fcfefe;
+  --paper-border: #c3dbe3;
+  --paper-line: #cfe3ea;
+  --ink: #1b313a;
+  --ink-secondary: #43616c;
+  --ink-muted: #678590;
+  --accent: #2b7a8c;
+  --accent-hover: #216271;
+  --accent-soft: #d9eef2;
+  --gold: #c99749;
+}
+
+[data-theme="midnight"] {
+  --spine-bg: #1f2838;
+  --spine-bg-deep: #151c29;
+  --spine-text: #eef1f7;
+  --spine-muted: #b0bccf;
+  --spine-active-bg: #f4f6fa;
+  --spine-active-text: #1e2736;
+  --desk-bg: #cbd2dd;
+  --canvas-bg: #e1e5ed;
+  --paper-bg: #f3f5f9;
+  --paper-card: #fbfcfe;
+  --paper-border: #c9d1dd;
+  --paper-line: #d4dbe5;
+  --ink: #1d2533;
+  --ink-secondary: #485468;
+  --ink-muted: #6c778b;
+  --accent: #3d5278;
+  --accent-hover: #2f4161;
+  --accent-soft: #dce2ee;
+  --gold: #c99742;
+}
+
+[data-spiral="silver"] {
+  --spiral-main: #9da4ab;
+  --spiral-highlight: #eef2f5;
+  --spiral-shadow: #575e66;
+}
+
+[data-spiral="copper"] {
+  --spiral-main: #b7765a;
+  --spiral-highlight: #f0c2ab;
+  --spiral-shadow: #6e3f2b;
+}
+
+[data-spiral="pine"] {
+  --spiral-main: #51664c;
+  --spiral-highlight: #94ab8d;
+  --spiral-shadow: #293826;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--desk-bg);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+  }
+
+  button,
+  a,
+  input,
+  textarea,
+  select {
+    outline-color: var(--accent);
+  }
+}
+
+.woodland-desk {
+  background-color: var(--desk-bg);
+  background-image:
+    radial-gradient(circle at 12% 18%, rgba(255, 252, 240, 0.35), transparent 45%),
+    radial-gradient(circle at 88% 82%, rgba(92, 74, 46, 0.08), transparent 45%);
+}
+
+.parchment-canvas {
+  background-color: var(--canvas-bg);
+  background-image:
+    radial-gradient(rgba(120, 102, 72, 0.06) 1px, transparent 0),
+    radial-gradient(rgba(120, 102, 72, 0.04) 1px, transparent 0);
+  background-size: 28px 28px;
+  background-position: 0 0, 14px 14px;
+}
+
+.paper-surface-lined,
+.paper-surface-narrow {
+  background-color: var(--page-tint, var(--paper-card));
+}
+.paper-surface-dots {
+  background-color: var(--page-tint, var(--paper-card));
+  background-image: radial-gradient(rgba(125, 113, 94, 0.24) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+.paper-surface-grid {
+  background-color: var(--page-tint, var(--paper-card));
+  background-image:
+    linear-gradient(to right, rgba(160, 146, 120, 0.14) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(160, 146, 120, 0.14) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+.paper-surface-blank {
+  background-color: var(--page-tint, var(--paper-card));
+}
+
+/* Pixel-exact aligned writing surfaces */
+.writing-lined {
+  line-height: 32px !important;
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+  background-color: transparent;
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent 0px,
+    transparent 30px,
+    rgba(120, 102, 82, 0.26) 30px,
+    rgba(120, 102, 82, 0.26) 31px,
+    transparent 31px,
+    transparent 32px
+  );
+  background-attachment: local;
+  background-position: 0 0;
+  background-size: 100% 32px;
+}
+
+.writing-narrow {
+  line-height: 24px !important;
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+  background-color: transparent;
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent 0px,
+    transparent 23px,
+    rgba(120, 102, 82, 0.26) 23px,
+    rgba(120, 102, 82, 0.26) 24px
+  );
+  background-attachment: local;
+  background-position: 0 0;
+  background-size: 100% 24px;
+}
+
+.writing-dots {
+  line-height: 28px !important;
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+  background-color: transparent;
+  background-image: radial-gradient(rgba(120, 106, 86, 0.42) 1.25px, transparent 1.25px);
+  background-attachment: local;
+  background-size: 24px 28px;
+  background-position: 8px 25px;
+}
+
+.writing-grid {
+  line-height: 28px !important;
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+  background-color: transparent;
+  background-image:
+    linear-gradient(to right, rgba(155, 140, 114, 0.24) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(155, 140, 114, 0.24) 1px, transparent 1px);
+  background-attachment: local;
+  background-size: 28px 28px;
+  background-position: 0 0;
+}
+
+.writing-blank {
+  line-height: 28px !important;
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+  background-color: transparent;
+}
+
+.binder-shadow {
+  box-shadow:
+    0 24px 60px -18px rgba(42, 34, 20, 0.28),
+    0 8px 20px -6px rgba(42, 34, 20, 0.14);
+}
+
+.notebook-page-left {
+  box-shadow:
+    inset -20px 0 28px -18px rgba(60, 48, 28, 0.16),
+    -4px 6px 14px -6px rgba(60, 48, 28, 0.12);
+}
+
+.notebook-page-right {
+  box-shadow:
+    inset 20px 0 28px -18px rgba(60, 48, 28, 0.16),
+    4px 6px 14px -6px rgba(60, 48, 28, 0.12);
+}
+
+.wood-sign {
+  background: linear-gradient(180deg, #9d6f44 0%, #835830 58%, #724a26 100%);
+  border: 2px solid #5b3b1e;
+  box-shadow:
+    inset 0 2px 0 rgba(242, 209, 165, 0.35),
+    inset 0 -3px 0 rgba(56, 35, 16, 0.35),
+    0 6px 12px rgba(15, 22, 14, 0.36);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(110, 96, 74, 0.28);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(110, 96, 74, 0.48);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.gsi-material-button {
+  -moz-user-select: none;
+  -webkit-user-select: none;
+  -ms-user-select: none;
+  -webkit-appearance: none;
+  background-color: #ffffff;
+  background-image: none;
+  border: 1px solid #747775;
+  border-radius: 20px;
+  box-sizing: border-box;
+  color: #1f1f1f;
+  cursor: pointer;
+  font-family: 'Roboto', var(--font-sans);
+  font-size: 14px;
+  height: 44px;
+  letter-spacing: 0.25px;
+  outline: none;
+  overflow: hidden;
+  padding: 0 18px;
+  position: relative;
+  text-align: center;
+  transition: background-color 0.218s, border-color 0.218s, box-shadow 0.218s;
+  vertical-align: middle;
+  white-space: nowrap;
+  width: auto;
+  max-width: 400px;
+  min-width: min-content;
+}
+
+.gsi-material-button .gsi-material-button-icon {
+  height: 20px;
+  margin-right: 12px;
+  min-width: 20px;
+  width: 20px;
+}
+
+.gsi-material-button .gsi-material-button-content-wrapper {
+  align-items: center;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  height: 100%;
+  justify-content: center;
+  position: relative;
+  width: 100%;
+}
+
+.gsi-material-button .gsi-material-button-contents {
+  flex-grow: 0;
+  font-weight: 500;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  vertical-align: top;
+}
+
+.gsi-material-button .gsi-material-button-state {
+  transition: opacity 0.218s;
+  bottom: 0;
+  left: 0;
+  opacity: 0;
+  position: absolute;
+  right: 0;
+  top: 0;
+}
+
+.gsi-material-button:disabled {
+  cursor: default;
+  background-color: #ffffff61;
+  border-color: #1f1f1f1f;
+}
+
+.gsi-material-button:disabled .gsi-material-button-contents,
+.gsi-material-button:disabled .gsi-material-button-icon {
+  opacity: 38%;
+}
+
+.gsi-material-button:not(:disabled):active .gsi-material-button-state,
+.gsi-material-button:not(:disabled):focus .gsi-material-button-state {
+  background-color: #303030;
+  opacity: 12%;
+}
+
+.gsi-material-button:not(:disabled):hover {
+  box-shadow: 0 1px 2px 0 rgba(60, 64, 67, 0.3), 0 1px 3px 1px rgba(60, 64, 67, 0.15);
+}
+
+.gsi-material-button:not(:disabled):hover .gsi-material-button-state {
+  background-color: #303030;
+  opacity: 8%;
+}
+

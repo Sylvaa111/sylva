@@ -1,0 +1,6 @@
+{
+  "name": "Sylva",
+  "description": "A cozy woodland spiral digital notebook and personal planner for tasks, calendars, trackers, notes, and custom pages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
